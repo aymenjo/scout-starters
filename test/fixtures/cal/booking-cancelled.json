@@ -1,0 +1,121 @@
+{
+  "triggerEvent": "BOOKING_CANCELLED",
+  "createdAt": "2026-11-24T08:00:00.000Z",
+  "payload": {
+    "bookerUrl": "https://cal.com",
+    "type": "appel-decouverte",
+    "title": "Appel découverte entre Consultant et Claire Moreau",
+    "description": "",
+    "startTime": "2027-01-12T09:00:00.000Z",
+    "endTime": "2027-01-12T09:30:00.000Z",
+    "eventTypeId": 1234567,
+    "organizer": {
+      "id": 1,
+      "name": "Consultant",
+      "email": "consultant@example.com",
+      "username": "consultant",
+      "timeZone": "Europe/Paris",
+      "language": {
+        "locale": "fr"
+      },
+      "timeFormat": "HH:mm",
+      "utcOffset": 60
+    },
+    "attendees": [
+      {
+        "email": "claire.moreau@example.com",
+        "name": "Claire Moreau",
+        "firstName": "Claire",
+        "lastName": "Moreau",
+        "timeZone": "Europe/Paris",
+        "language": {
+          "locale": "fr"
+        },
+        "utcOffset": 60
+      }
+    ],
+    "responses": {
+      "name": {
+        "label": "your_name",
+        "value": "Claire Moreau",
+        "isHidden": false
+      },
+      "email": {
+        "label": "email_address",
+        "value": "claire.moreau@example.com",
+        "isHidden": false
+      },
+      "location": {
+        "label": "location",
+        "value": {
+          "optionValue": "",
+          "value": "integrations:daily"
+        },
+        "isHidden": false
+      },
+      "notes": {
+        "label": "additional_notes",
+        "isHidden": false
+      },
+      "guests": {
+        "label": "additional_guests",
+        "value": [],
+        "isHidden": false
+      },
+      "entreprise": {
+        "label": "Entreprise",
+        "value": "Atelier Moreau",
+        "isHidden": true
+      },
+      "site": {
+        "label": "Site web",
+        "value": "https://atelier-moreau.example.com",
+        "isHidden": true
+      },
+      "role": {
+        "label": "Rôle",
+        "value": "Dirigeante",
+        "isHidden": true
+      },
+      "taille": {
+        "label": "Taille de l'entreprise",
+        "value": "De 10 à 50 personnes",
+        "isHidden": true
+      },
+      "budget": {
+        "label": "Budget",
+        "value": "De 3 000 à 10 000 € HT",
+        "isHidden": true
+      },
+      "demarrage": {
+        "label": "Démarrage",
+        "value": "Dans les 3 mois",
+        "isHidden": true
+      },
+      "decideur": {
+        "label": "Qui décide",
+        "value": "Moi",
+        "isHidden": true
+      },
+      "besoin": {
+        "label": "Besoin",
+        "value": "[qualifie] Nous saisissons à la main 200 bons de commande par semaine depuis des emails. Je veux automatiser l'extraction et la saisie dans notre ERP.",
+        "isHidden": true
+      },
+      "consentement": {
+        "label": "Consentement",
+        "value": "Oui",
+        "isHidden": true
+      }
+    },
+    "location": "integrations:daily",
+    "uid": "fx-qualified-0001",
+    "bookingId": 4242,
+    "cancellationReason": "Je ne suis plus disponible.",
+    "cancelledBy": "claire.moreau@example.com",
+    "iCalUID": "fx-qualified-0001@Cal.com",
+    "iCalSequence": 1,
+    "status": "CANCELLED",
+    "metadata": {}
+  }
+}

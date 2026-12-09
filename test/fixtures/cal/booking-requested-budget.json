@@ -1,0 +1,126 @@
+{
+  "triggerEvent": "BOOKING_REQUESTED",
+  "createdAt": "2026-11-23T10:15:00.000Z",
+  "payload": {
+    "bookerUrl": "https://cal.com",
+    "type": "appel-decouverte",
+    "title": "Appel découverte entre Consultant et Inès Garnier",
+    "description": "",
+    "additionalNotes": "",
+    "customInputs": {},
+    "startTime": "2027-01-12T09:00:00.000Z",
+    "endTime": "2027-01-12T09:30:00.000Z",
+    "eventTypeId": 1234567,
+    "organizer": {
+      "id": 1,
+      "name": "Consultant",
+      "email": "consultant@example.com",
+      "username": "consultant",
+      "timeZone": "Europe/Paris",
+      "language": {
+        "locale": "fr"
+      },
+      "timeFormat": "HH:mm",
+      "utcOffset": 60
+    },
+    "attendees": [
+      {
+        "email": "ines.garnier@example.com",
+        "name": "Inès Garnier",
+        "firstName": "Inès",
+        "lastName": "Garnier",
+        "timeZone": "Europe/Paris",
+        "language": {
+          "locale": "fr"
+        },
+        "utcOffset": 60
+      }
+    ],
+    "responses": {
+      "name": {
+        "label": "your_name",
+        "value": "Inès Garnier",
+        "isHidden": false
+      },
+      "email": {
+        "label": "email_address",
+        "value": "ines.garnier@example.com",
+        "isHidden": false
+      },
+      "location": {
+        "label": "location",
+        "value": {
+          "optionValue": "",
+          "value": "integrations:daily"
+        },
+        "isHidden": false
+      },
+      "notes": {
+        "label": "additional_notes",
+        "isHidden": false
+      },
+      "guests": {
+        "label": "additional_guests",
+        "value": [],
+        "isHidden": false
+      },
+      "entreprise": {
+        "label": "Entreprise",
+        "value": "Boutique Garnier",
+        "isHidden": true
+      },
+      "site": {
+        "label": "Site web",
+        "value": "https://boutique-garnier.example.com",
+        "isHidden": true
+      },
+      "role": {
+        "label": "Rôle",
+        "value": "Dirigeante",
+        "isHidden": true
+      },
+      "taille": {
+        "label": "Taille de l'entreprise",
+        "value": "De 5 à 10 personnes",
+        "isHidden": true
+      },
+      "budget": {
+        "label": "Budget",
+        "value": "Moins de 3 000 € HT",
+        "isHidden": true
+      },
+      "demarrage": {
+        "label": "Démarrage",
+        "value": "Dans les 3 mois",
+        "isHidden": true
+      },
+      "decideur": {
+        "label": "Qui décide",
+        "value": "Moi",
+        "isHidden": true
+      },
+      "besoin": {
+        "label": "Besoin",
+        "value": "[non-qualifie:budget_below_minimum] Une petite automatisation entre notre boutique en ligne et la comptabilité.",
+        "isHidden": true
+      },
+      "consentement": {
+        "label": "Consentement",
+        "value": "Oui",
+        "isHidden": true
+      }
+    },
+    "userFieldsResponses": {},
+    "location": "integrations:daily",
+    "destinationCalendar": null,
+    "iCalUID": "fx-budget-0003@Cal.com",
+    "iCalSequence": 0,
+    "requiresConfirmation": true,
+    "uid": "fx-budget-0003",
+    "bookingId": 4242,
+    "metadata": {},
+    "status": "PENDING",
+    "eventTitle": "Appel découverte",
+    "length": 30
+  }
+}
