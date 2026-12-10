@@ -1,0 +1,86 @@
+{
+  "_comment": "Fixture d'après la documentation Cal.com (FORM_SUBMITTED) : à remplacer par une capture réelle.",
+  "triggerEvent": "FORM_SUBMITTED",
+  "createdAt": "2026-11-23T10:00:00.000Z",
+  "payload": {
+    "formId": "fx-routing-form-0001",
+    "formName": "Demande d'appel découverte",
+    "teamId": null,
+    "redirect": {
+      "type": "customPageMessage",
+      "value": "Merci pour votre demande."
+    },
+    "responses": {
+      "name": {
+        "value": "Henri Blanc",
+        "response": "Henri Blanc"
+      },
+      "email": {
+        "value": "henri.blanc@example.com",
+        "response": "henri.blanc@example.com"
+      },
+      "entreprise": {
+        "value": "Atelier Blanc",
+        "response": "Atelier Blanc"
+      },
+      "site": {
+        "value": "https://atelier-blanc.example.com",
+        "response": "https://atelier-blanc.example.com"
+      },
+      "role": {
+        "value": "Gérant",
+        "response": "Gérant"
+      },
+      "taille": {
+        "value": "Plus de 50 personnes",
+        "response": {
+          "label": "Plus de 50 personnes",
+          "id": "opt-taille"
+        }
+      },
+      "budget": {
+        "value": "De 3 000 à 10 000 € HT",
+        "response": {
+          "label": "De 3 000 à 10 000 € HT",
+          "id": "opt-budget"
+        }
+      },
+      "demarrage": {
+        "value": "Dans les 3 mois",
+        "response": {
+          "label": "Dans les 3 mois",
+          "id": "opt-demarrage"
+        }
+      },
+      "decideur": {
+        "value": "Moi",
+        "response": {
+          "label": "Moi",
+          "id": "opt-decideur"
+        }
+      },
+      "besoin": {
+        "value": "Automatiser le suivi des devis et des relances clients.",
+        "response": "Automatiser le suivi des devis et des relances clients."
+      },
+      "consentement": {
+        "value": "Oui",
+        "response": {
+          "label": "Oui",
+          "id": "opt-consentement"
+        }
+      }
+    },
+    "name": "Henri Blanc",
+    "email": "henri.blanc@example.com",
+    "entreprise": "Atelier Blanc",
+    "site": "https://atelier-blanc.example.com",
+    "role": "Gérant",
+    "taille": "Plus de 50 personnes",
+    "budget": "De 3 000 à 10 000 € HT",
+    "demarrage": "Dans les 3 mois",
+    "decideur": "Moi",
+    "besoin": "Automatiser le suivi des devis et des relances clients.",
+    "consentement": "Oui"
+  }
+}

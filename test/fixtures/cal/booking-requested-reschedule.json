@@ -1,0 +1,127 @@
+{
+  "triggerEvent": "BOOKING_REQUESTED",
+  "createdAt": "2026-11-23T12:00:00.000Z",
+  "payload": {
+    "bookerUrl": "https://cal.com",
+    "type": "appel-decouverte",
+    "title": "Appel découverte entre Consultant et Sarah Petit",
+    "description": "",
+    "additionalNotes": "",
+    "customInputs": {},
+    "startTime": "2027-01-13T10:00:00.000Z",
+    "endTime": "2027-01-13T10:30:00.000Z",
+    "eventTypeId": 1234567,
+    "organizer": {
+      "id": 1,
+      "name": "Consultant",
+      "email": "consultant@example.com",
+      "username": "consultant",
+      "timeZone": "Europe/Paris",
+      "language": {
+        "locale": "fr"
+      },
+      "timeFormat": "HH:mm",
+      "utcOffset": 60
+    },
+    "attendees": [
+      {
+        "email": "sarah.petit@example.com",
+        "name": "Sarah Petit",
+        "firstName": "Sarah",
+        "lastName": "Petit",
+        "timeZone": "Europe/Paris",
+        "language": {
+          "locale": "fr"
+        },
+        "utcOffset": 60
+      }
+    ],
+    "responses": {
+      "name": {
+        "label": "your_name",
+        "value": "Sarah Petit",
+        "isHidden": false
+      },
+      "email": {
+        "label": "email_address",
+        "value": "sarah.petit@example.com",
+        "isHidden": false
+      },
+      "location": {
+        "label": "location",
+        "value": {
+          "optionValue": "",
+          "value": "integrations:daily"
+        },
+        "isHidden": false
+      },
+      "notes": {
+        "label": "additional_notes",
+        "isHidden": false
+      },
+      "guests": {
+        "label": "additional_guests",
+        "value": [],
+        "isHidden": false
+      },
+      "entreprise": {
+        "label": "Entreprise",
+        "value": "Petit & Associés",
+        "isHidden": true
+      },
+      "site": {
+        "label": "Site web",
+        "value": "",
+        "isHidden": true
+      },
+      "role": {
+        "label": "Rôle",
+        "value": "Dirigeante",
+        "isHidden": true
+      },
+      "taille": {
+        "label": "Taille de l'entreprise",
+        "value": "11 à 50 personnes",
+        "isHidden": true
+      },
+      "budget": {
+        "label": "Budget",
+        "value": "De 3 000 à 10 000 € HT",
+        "isHidden": true
+      },
+      "demarrage": {
+        "label": "Démarrage",
+        "value": "Dans les 3 mois",
+        "isHidden": true
+      },
+      "decideur": {
+        "label": "Qui décide",
+        "value": "Moi avec un associé",
+        "isHidden": true
+      },
+      "besoin": {
+        "label": "Besoin",
+        "value": "[doute] On aimerait faire quelque chose avec l'IA, mais on ne sait pas encore quoi.",
+        "isHidden": true
+      },
+      "consentement": {
+        "label": "Consentement",
+        "value": "Oui",
+        "isHidden": true
+      }
+    },
+    "userFieldsResponses": {},
+    "location": "integrations:daily",
+    "destinationCalendar": null,
+    "iCalUID": "fx-review-0005@Cal.com",
+    "iCalSequence": 1,
+    "requiresConfirmation": true,
+    "uid": "fx-review-0005-r1",
+    "bookingId": 4242,
+    "metadata": {},
+    "status": "PENDING",
+    "eventTitle": "Appel découverte",
+    "length": 30,
+    "rescheduleUid": "fx-review-0005"
+  }
+}

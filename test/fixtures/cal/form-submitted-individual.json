@@ -1,0 +1,86 @@
+{
+  "_comment": "Fixture d'après la documentation Cal.com (FORM_SUBMITTED) : à remplacer par une capture réelle.",
+  "triggerEvent": "FORM_SUBMITTED",
+  "createdAt": "2026-11-23T10:00:00.000Z",
+  "payload": {
+    "formId": "fx-routing-form-0001",
+    "formName": "Demande d'appel découverte",
+    "teamId": null,
+    "redirect": {
+      "type": "customPageMessage",
+      "value": "Merci pour votre demande."
+    },
+    "responses": {
+      "name": {
+        "value": "Marc Petit",
+        "response": "Marc Petit"
+      },
+      "email": {
+        "value": "marc.petit@example.com",
+        "response": "marc.petit@example.com"
+      },
+      "entreprise": {
+        "value": "Atelier Petit",
+        "response": "Atelier Petit"
+      },
+      "site": {
+        "value": "https://atelier-petit.example.com",
+        "response": "https://atelier-petit.example.com"
+      },
+      "role": {
+        "value": "Gérant",
+        "response": "Gérant"
+      },
+      "taille": {
+        "value": "Particulier (pas d'entreprise)",
+        "response": {
+          "label": "Particulier (pas d'entreprise)",
+          "id": "opt-taille"
+        }
+      },
+      "budget": {
+        "value": "De 3 000 à 10 000 € HT",
+        "response": {
+          "label": "De 3 000 à 10 000 € HT",
+          "id": "opt-budget"
+        }
+      },
+      "demarrage": {
+        "value": "Dans les 3 mois",
+        "response": {
+          "label": "Dans les 3 mois",
+          "id": "opt-demarrage"
+        }
+      },
+      "decideur": {
+        "value": "Moi",
+        "response": {
+          "label": "Moi",
+          "id": "opt-decideur"
+        }
+      },
+      "besoin": {
+        "value": "Automatiser le suivi des devis et des relances clients.",
+        "response": "Automatiser le suivi des devis et des relances clients."
+      },
+      "consentement": {
+        "value": "Oui",
+        "response": {
+          "label": "Oui",
+          "id": "opt-consentement"
+        }
+      }
+    },
+    "name": "Marc Petit",
+    "email": "marc.petit@example.com",
+    "entreprise": "Atelier Petit",
+    "site": "https://atelier-petit.example.com",
+    "role": "Gérant",
+    "taille": "Particulier (pas d'entreprise)",
+    "budget": "De 3 000 à 10 000 € HT",
+    "demarrage": "Dans les 3 mois",
+    "decideur": "Moi",
+    "besoin": "Automatiser le suivi des devis et des relances clients.",
+    "consentement": "Oui"
+  }
+}

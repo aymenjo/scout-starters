@@ -1,0 +1,86 @@
+{
+  "_comment": "Fixture d'après la documentation Cal.com (FORM_SUBMITTED) : à remplacer par une capture réelle.",
+  "triggerEvent": "FORM_SUBMITTED",
+  "createdAt": "2026-11-23T10:00:00.000Z",
+  "payload": {
+    "formId": "fx-routing-form-0001",
+    "formName": "Demande d'appel découverte",
+    "teamId": null,
+    "redirect": {
+      "type": "customPageMessage",
+      "value": "Merci pour votre demande."
+    },
+    "responses": {
+      "name": {
+        "value": "Nadia Faure",
+        "response": "Nadia Faure"
+      },
+      "email": {
+        "value": "nadia.faure@example.com",
+        "response": "nadia.faure@example.com"
+      },
+      "entreprise": {
+        "value": "Atelier Faure",
+        "response": "Atelier Faure"
+      },
+      "site": {
+        "value": "https://atelier-faure.example.com",
+        "response": "https://atelier-faure.example.com"
+      },
+      "role": {
+        "value": "Gérant",
+        "response": "Gérant"
+      },
+      "taille": {
+        "value": "11 à 50 personnes",
+        "response": {
+          "label": "11 à 50 personnes",
+          "id": "opt-taille"
+        }
+      },
+      "budget": {
+        "value": "Moins de 3 000 € HT",
+        "response": {
+          "label": "Moins de 3 000 € HT",
+          "id": "opt-budget"
+        }
+      },
+      "demarrage": {
+        "value": "Dans les 3 mois",
+        "response": {
+          "label": "Dans les 3 mois",
+          "id": "opt-demarrage"
+        }
+      },
+      "decideur": {
+        "value": "Moi",
+        "response": {
+          "label": "Moi",
+          "id": "opt-decideur"
+        }
+      },
+      "besoin": {
+        "value": "Automatiser le suivi des devis et des relances clients.",
+        "response": "Automatiser le suivi des devis et des relances clients."
+      },
+      "consentement": {
+        "value": "Oui",
+        "response": {
+          "label": "Oui",
+          "id": "opt-consentement"
+        }
+      }
+    },
+    "name": "Nadia Faure",
+    "email": "nadia.faure@example.com",
+    "entreprise": "Atelier Faure",
+    "site": "https://atelier-faure.example.com",
+    "role": "Gérant",
+    "taille": "11 à 50 personnes",
+    "budget": "Moins de 3 000 € HT",
+    "demarrage": "Dans les 3 mois",
+    "decideur": "Moi",
+    "besoin": "Automatiser le suivi des devis et des relances clients.",
+    "consentement": "Oui"
+  }
+}

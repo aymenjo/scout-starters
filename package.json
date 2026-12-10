@@ -1,0 +1,47 @@
+{
+  "name": "scout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "dev:inngest": "npx --yes inngest-cli@latest dev -u http://localhost:3000/api/inngest --no-discovery",
+    "build": "tsx scripts/check-config.ts && next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "vitest run --config vitest.e2e.config.ts",
+    "test:db": "supabase test db",
+    "check": "npm run lint && npm run typecheck && npm test",
+    "check:config": "tsx scripts/check-config.ts",
+    "db:types": "supabase gen types typescript --schema public > src/lib/db/database.types.ts",
+    "replay:cal": "tsx scripts/replay-cal.ts",
+    "replay:telegram": "tsx scripts/replay-telegram.ts",
+    "recap": "tsx scripts/recap.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.7.0",
+    "@supabase/supabase-js": "^2.119.0",
+    "inngest": "^4.26.2",
+    "next": "^16.4.6",
+    "nodemailer": "^10.5.0",
+    "resend": "^6.37.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.4.6",
+    "supabase": "^3.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.0"
+  }
+}

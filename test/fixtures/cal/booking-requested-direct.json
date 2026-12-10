@@ -1,0 +1,86 @@
+{
+  "triggerEvent": "BOOKING_REQUESTED",
+  "createdAt": "2026-11-23T10:15:00.000Z",
+  "payload": {
+    "bookerUrl": "https://cal.com",
+    "type": "rendez-vous-direct",
+    "title": "Rendez-vous direct entre Consultant et Lucas Bernard",
+    "description": "",
+    "additionalNotes": "",
+    "customInputs": {},
+    "startTime": "2027-01-12T09:00:00.000Z",
+    "endTime": "2027-01-12T09:30:00.000Z",
+    "eventTypeId": 7654321,
+    "organizer": {
+      "id": 1,
+      "name": "Consultant",
+      "email": "consultant@example.com",
+      "username": "consultant",
+      "timeZone": "Europe/Paris",
+      "language": {
+        "locale": "fr"
+      },
+      "timeFormat": "HH:mm",
+      "utcOffset": 60
+    },
+    "attendees": [
+      {
+        "email": "lucas.bernard@example.com",
+        "name": "Lucas Bernard",
+        "firstName": "Lucas",
+        "lastName": "Bernard",
+        "timeZone": "Europe/Paris",
+        "language": {
+          "locale": "fr"
+        },
+        "utcOffset": 60
+      }
+    ],
+    "responses": {
+      "name": {
+        "label": "your_name",
+        "value": "Lucas Bernard",
+        "isHidden": false
+      },
+      "email": {
+        "label": "email_address",
+        "value": "lucas.bernard@example.com",
+        "isHidden": false
+      },
+      "location": {
+        "label": "location",
+        "value": {
+          "optionValue": "",
+          "value": "integrations:daily"
+        },
+        "isHidden": false
+      },
+      "notes": {
+        "label": "additional_notes",
+        "isHidden": false
+      },
+      "guests": {
+        "label": "additional_guests",
+        "value": [],
+        "isHidden": false
+      },
+      "consentement": {
+        "label": "J'accepte d'être recontacté par email au sujet de ma demande.",
+        "value": "Oui",
+        "isHidden": false
+      }
+    },
+    "userFieldsResponses": {},
+    "location": "integrations:daily",
+    "destinationCalendar": null,
+    "iCalUID": "fx-direct-0008@Cal.com",
+    "iCalSequence": 0,
+    "requiresConfirmation": true,
+    "uid": "fx-direct-0008",
+    "bookingId": 4242,
+    "metadata": {},
+    "status": "PENDING",
+    "eventTitle": "Rendez-vous direct",
+    "length": 30
+  }
+}

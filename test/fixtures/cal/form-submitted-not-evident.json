@@ -1,0 +1,86 @@
+{
+  "_comment": "Fixture d'après la documentation Cal.com (FORM_SUBMITTED) : à remplacer par une capture réelle.",
+  "triggerEvent": "FORM_SUBMITTED",
+  "createdAt": "2026-11-23T10:00:00.000Z",
+  "payload": {
+    "formId": "fx-routing-form-0001",
+    "formName": "Demande d'appel découverte",
+    "teamId": null,
+    "redirect": {
+      "type": "customPageMessage",
+      "value": "Merci pour votre demande."
+    },
+    "responses": {
+      "name": {
+        "value": "Thomas Girard",
+        "response": "Thomas Girard"
+      },
+      "email": {
+        "value": "thomas.girard@example.com",
+        "response": "thomas.girard@example.com"
+      },
+      "entreprise": {
+        "value": "Atelier Girard",
+        "response": "Atelier Girard"
+      },
+      "site": {
+        "value": "https://atelier-girard.example.com",
+        "response": "https://atelier-girard.example.com"
+      },
+      "role": {
+        "value": "Gérant",
+        "response": "Gérant"
+      },
+      "taille": {
+        "value": "2 à 4 personnes",
+        "response": {
+          "label": "2 à 4 personnes",
+          "id": "opt-taille"
+        }
+      },
+      "budget": {
+        "value": "Je ne sais pas encore",
+        "response": {
+          "label": "Je ne sais pas encore",
+          "id": "opt-budget"
+        }
+      },
+      "demarrage": {
+        "value": "Dans les 3 mois",
+        "response": {
+          "label": "Dans les 3 mois",
+          "id": "opt-demarrage"
+        }
+      },
+      "decideur": {
+        "value": "Moi",
+        "response": {
+          "label": "Moi",
+          "id": "opt-decideur"
+        }
+      },
+      "besoin": {
+        "value": "Automatiser le suivi des devis et des relances clients.",
+        "response": "Automatiser le suivi des devis et des relances clients."
+      },
+      "consentement": {
+        "value": "Oui",
+        "response": {
+          "label": "Oui",
+          "id": "opt-consentement"
+        }
+      }
+    },
+    "name": "Thomas Girard",
+    "email": "thomas.girard@example.com",
+    "entreprise": "Atelier Girard",
+    "site": "https://atelier-girard.example.com",
+    "role": "Gérant",
+    "taille": "2 à 4 personnes",
+    "budget": "Je ne sais pas encore",
+    "demarrage": "Dans les 3 mois",
+    "decideur": "Moi",
+    "besoin": "Automatiser le suivi des devis et des relances clients.",
+    "consentement": "Oui"
+  }
+}
