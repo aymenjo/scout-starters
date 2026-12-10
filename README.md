@@ -2,10 +2,10 @@
 
 Récupère le projet au début de chaque live et crée ta propre copie sur ton GitHub.
 
-## ▶️ Session en cours : #1 – Phase 1 : le tri automatique
+## ▶️ Session en cours : #v1.0.0 – Version 1 de scout
 
 ```bash
-npx degit aymenjo/scout-starters#phase-1 mon-projet
+npx degit aymenjo/scout-starters#v1.0.0 mon-projet
 ```
 
 Ensuite :
@@ -14,7 +14,7 @@ Ensuite :
 2. **Mets-le sur ton GitHub** :
 
 ```bash
-git init && git add . && git commit -m "Départ session 1"
+git init && git add . && git commit -m "Départ session v1.0.0"
 gh repo create mon-projet --private --source=. --push
 ```
 
@@ -25,8 +25,8 @@ gh repo create mon-projet --private --source=. --push
 | Session | Thème |
 |---|---|
 | #1 | PRD & PLAN sont prêts |
+| #1 | Phase 1 : le tri automatique |
 | #2 | Phases 1 et 2 réalisées |
 | #v1.0.0 | Version 1 de scout |
-| #1 | Phase 1 : le tri automatique |
 
-Pour une autre session, remplace `phase-1` par son code dans la commande.
+Pour une autre session, remplace `v1.0.0` par son code dans la commande.
