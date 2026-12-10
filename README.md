@@ -22,11 +22,11 @@ gh repo create mon-projet --private --source=. --push
 
 ## 📚 Toutes les sessions
 
-| Session | Thème |
+| Code | Thème |
 |---|---|
-| #1 | PRD & PLAN sont prêts |
-| #1 | Phase 1 : le tri automatique |
-| #2 | Phases 1 et 2 réalisées |
-| #v1.0.0 | Version 1 de scout |
+| `session-1` | PRD & PLAN sont prêts |
+| `phase-1` | Phase 1 : le tri automatique |
+| `session-2` | Phases 1 et 2 réalisées |
+| `v1.0.0` | Version 1 de scout |
 
 Pour une autre session, remplace `v1.0.0` par son code dans la commande.
