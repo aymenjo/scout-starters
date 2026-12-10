@@ -1,0 +1,19 @@
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+
+# Dépendances et fichiers système
+node_modules/
+.DS_Store
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets locaux
+.env
+.env*.local
+
+# Vercel
+.vercel
